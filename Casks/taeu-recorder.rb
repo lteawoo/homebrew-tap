@@ -14,10 +14,13 @@ cask "taeu-recorder" do
 
   app "taeu-recorder.app"
 
-  postflight do
-    system_command "/usr/bin/xattr",
-                   args: ["-dr", "com.apple.quarantine", "#{appdir}/taeu-recorder.app"],
-                   must_succeed: false
+  postflight_steps do
+    if_path_exists "taeu-recorder.app", base: :appdir do
+      run "/usr/bin/xattr",
+          args:         ["-dr", "com.apple.quarantine", "{{appdir}}/taeu-recorder.app"],
+          must_succeed: false,
+          print_stderr: false
+    end
   end
 
   zap trash: [
