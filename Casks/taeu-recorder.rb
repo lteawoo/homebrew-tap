@@ -1,9 +1,9 @@
 cask "taeu-recorder" do
   arch arm: "aarch64", intel: "x64"
 
-  version "0.4.0"
-  sha256 arm:   "8201916d2198fad9fad0e1ae4f61679a1b507211ebb4c153905262aad873257c",
-         intel: "e57daafa845486513d6af95d03a3f9def8d6ab268d6f3efad5799de72cb3e1bd"
+  version "0.4.1"
+  sha256 arm:   "b4ba48897a741d976555d6579855d7a7d62b6d90d9e775a78be72916ba67d324",
+         intel: "75974e80d812e44913a65964e71a4a7fbd9a4d5fc3f2b9bd95d4fb3b8637be90"
 
   url "https://github.com/lteawoo/taeu-recorder/releases/download/v#{version}/taeu-recorder_#{version}_#{arch}.dmg"
   name "taeu-recorder"
