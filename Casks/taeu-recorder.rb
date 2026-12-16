@@ -8,7 +8,7 @@ cask "taeu-recorder" do
   url "https://github.com/lteawoo/taeu-recorder/releases/download/v#{version}/taeu-recorder_#{version}_#{arch}.dmg"
   name "taeu-recorder"
   desc "Scripted product demo video recorder and studio"
-  homepage "https://github.com/lteawoo/taeu-recorder"
+  homepage "https://recorder.taeu.dev/"
 
   depends_on :macos
 
